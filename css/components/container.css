@@ -1,0 +1,22 @@
+.container{
+	width: 700px;
+	margin: 0 auto;
+}
+
+.surf-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  color: #0a2540;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.surf-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  color: #3a506b;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
